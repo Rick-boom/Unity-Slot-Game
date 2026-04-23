@@ -6,7 +6,7 @@ using UnityEngine.EventSystems;
 
 public class SetupScene : EditorWindow
 {
-    [MenuItem("SlotGame/Setup Scene")]
+    [MenuItem("Tools/SlotGame/Setup Scene")]
     public static void CreateSlotMachineScene()
     {
         Debug.Log("Setting up Slot Machine Scene...");
@@ -131,7 +131,7 @@ public class SetupScene : EditorWindow
         GameObject creditsObj = new GameObject("CreditsText");
         creditsObj.transform.SetParent(canvasObj.transform, false);
         Text creditsText = creditsObj.AddComponent<Text>();
-        creditsText.font = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        creditsText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         creditsText.fontSize = 40;
         creditsText.color = Color.white;
         creditsText.alignment = TextAnchor.MiddleCenter;
@@ -141,7 +141,7 @@ public class SetupScene : EditorWindow
         GameObject betObj = new GameObject("BetText");
         betObj.transform.SetParent(canvasObj.transform, false);
         Text betText = betObj.AddComponent<Text>();
-        betText.font = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        betText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         betText.fontSize = 40;
         betText.color = Color.yellow;
         betText.alignment = TextAnchor.MiddleCenter;
@@ -160,7 +160,7 @@ public class SetupScene : EditorWindow
         spinTextObj.transform.SetParent(spinBtnObj.transform, false);
         Text spinText = spinTextObj.AddComponent<Text>();
         spinText.text = "SPIN";
-        spinText.font = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        spinText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         spinText.fontSize = 40;
         spinText.color = Color.black;
         spinText.alignment = TextAnchor.MiddleCenter;
@@ -181,7 +181,7 @@ public class SetupScene : EditorWindow
         GameObject resTextObj = new GameObject("ResultText");
         resTextObj.transform.SetParent(popupObj.transform, false);
         Text resText = resTextObj.AddComponent<Text>();
-        resText.font = Resources.GetBuiltinResource<Font>("Arial.ttf");
+        resText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         resText.fontSize = 60;
         resText.color = Color.yellow;
         resText.alignment = TextAnchor.MiddleCenter;

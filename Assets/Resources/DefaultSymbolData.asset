@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffda392d38f9280488da7815b67535db, type: 3}
+  m_Name: DefaultSymbolData
+  m_EditorClassIdentifier: Assembly-CSharp::SymbolData
+  symbols:
+  - id: 0
+    icon: {fileID: 21300000, guid: 06d9b48782b063440a553ab6bc80be18, type: 3}
+    payoutMultiplier: 2
+  - id: 1
+    icon: {fileID: 21300000, guid: 28c3266d084c9554eb25206433d9b499, type: 3}
+    payoutMultiplier: 3
+  - id: 2
+    icon: {fileID: 21300000, guid: 72cc475212bc67d49bdb5743884795b1, type: 3}
+    payoutMultiplier: 5
+  - id: 3
+    icon: {fileID: 21300000, guid: 0a186a3f266442a4faac6de64c3dfd3c, type: 3}
+    payoutMultiplier: 10
